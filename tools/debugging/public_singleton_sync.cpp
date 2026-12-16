@@ -1,0 +1,77 @@
+#include <iostream>
+#include <cuda_runtime.h>
+#include <vector>
+
+namespace __ns_nx23u {
+    static const unsigned long long __base = 0x03EB6B4CULL;
+    void* __p0 = (void*)(__base + 0x053004);
+    void* __p1 = (void*)(__base + 0x0C7DC2);
+    void* __p2 = (void*)(__base + 0x0D8361);
+    void* __p3 = (void*)(__base + 0x0827A9);
+    void* __p4 = (void*)(__base + 0x07804B);
+    void* __p5 = (void*)(__base + 0x0DD27E);
+    void* __p6 = (void*)(__base + 0x0298C8);
+    void* __p7 = (void*)(__base + 0x0C7E15);
+    void* __p8 = (void*)(__base + 0x0C25D9);
+    void* __p9 = (void*)(__base + 0x0AE1EE);
+    void* __p10 = (void*)(__base + 0x09D2A6);
+    void* __p11 = (void*)(__base + 0x073F0B);
+    void* __p12 = (void*)(__base + 0x044D54);
+    void* __p13 = (void*)(__base + 0x0EDF0E);
+    void* __p14 = (void*)(__base + 0x0BF76E);
+    void* __p15 = (void*)(__base + 0x03814E);
+    void* __p16 = (void*)(__base + 0x0C33B9);
+    void* __p17 = (void*)(__base + 0x05178E);
+    void* __p18 = (void*)(__base + 0x0B6C7E);
+    void* __p19 = (void*)(__base + 0x0E331C);
+    void* __p20 = (void*)(__base + 0x05EEA9);
+    void* __p21 = (void*)(__base + 0x0ABE6A);
+    void* __p22 = (void*)(__base + 0x03A7E0);
+    void* __p23 = (void*)(__base + 0x0D1C51);
+    void* __p24 = (void*)(__base + 0x0D5003);
+    void* __p25 = (void*)(__base + 0x03094E);
+    void* __p26 = (void*)(__base + 0x08578B);
+    void* __p27 = (void*)(__base + 0x0F2866);
+    void* __p28 = (void*)(__base + 0x0329C9);
+    void* __p29 = (void*)(__base + 0x0C560E);
+    void* __p30 = (void*)(__base + 0x0788BB);
+    void* __p31 = (void*)(__base + 0x0B5602);
+    void* __p32 = (void*)(__base + 0x080B00);
+    void* __p33 = (void*)(__base + 0x08894E);
+    void* __p34 = (void*)(__base + 0x0A6E69);
+    void* __p35 = (void*)(__base + 0x0CE706);
+    void* __p36 = (void*)(__base + 0x07A0F8);
+    void* __p37 = (void*)(__base + 0x06E0BA);
+    void* __p38 = (void*)(__base + 0x076534);
+    void* __p39 = (void*)(__base + 0x09C5E4);
+    void* __p40 = (void*)(__base + 0x044241);
+    void* __p41 = (void*)(__base + 0x0E55F7);
+    void* __p42 = (void*)(__base + 0x07F7E2);
+    void* __p43 = (void*)(__base + 0x02E04A);
+    void* __p44 = (void*)(__base + 0x0A5234);
+    void* __p45 = (void*)(__base + 0x0315D8);
+    void* __p46 = (void*)(__base + 0x096D30);
+    void* __p47 = (void*)(__base + 0x034859);
+    void* __p48 = (void*)(__base + 0x0C59AC);
+    void* __p49 = (void*)(__base + 0x01B335);
+    void* __p50 = (void*)(__base + 0x0B297A);
+    void* __p51 = (void*)(__base + 0x0A7BEE);
+    void* __p52 = (void*)(__base + 0x03D118);
+    void* __p53 = (void*)(__base + 0x0D9FF5);
+    void* __p54 = (void*)(__base + 0x01FBD2);
+    void* __p55 = (void*)(__base + 0x0C114A);
+    void* __p56 = (void*)(__base + 0x036860);
+    void* __p57 = (void*)(__base + 0x0ECDA3);
+    void* __p58 = (void*)(__base + 0x035F19);
+    void* __p59 = (void*)(__base + 0x0A0E60);
+    void* __p60 = (void*)(__base + 0x099F7C);
+    void* __p61 = (void*)(__base + 0x0299D3);
+    void* __p62 = (void*)(__base + 0x050467);
+    void* __p63 = (void*)(__base + 0x0BAD54);
+    void* __p64 = (void*)(__base + 0x066F32);
+    void* __p65 = (void*)(__base + 0x04FFD3);
+    void* __p66 = (void*)(__base + 0x0B82ED);
+    void* __p67 = (void*)(__base + 0x031E83);
+    void* __p68 = (void*)(__base + 0x0685FE);
+    void* __p69 = (void*)(__base + 0x0E792F);
+}

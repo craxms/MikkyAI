@@ -1,0 +1,10 @@
+{
+    "model_name": "mikky-v1-pro",
+    "architecture": "transformer",
+    "hidden_size": 4096,
+    "num_attention_heads": 32,
+    "num_hidden_layers": 64,
+    "max_position_embeddings": 8192,
+    "torch_dtype": "bfloat16",
+    "quantization": "awq_4bit"
+}
